@@ -10,8 +10,8 @@ int main(int argc, char* argv[]) {
         "Run",
         SDL_WINDOWPOS_CENTERED,
         SDL_WINDOWPOS_CENTERED,
-        680,
         480,
+        680,
         SDL_WINDOW_SHOWN
     );
 
